@@ -24,3 +24,5 @@ deepseek-v4-flash
 https://opencode.ai/product/browse
 browse 让OpenCode操作系统的浏览器
 ```
+
+没找到好的记忆插件，临时用AGENTS.md解决
