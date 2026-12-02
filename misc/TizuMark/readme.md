@@ -1,6 +1,6 @@
 # TizuMark
 
-用 MarkFlowy 吧
+用 Winc 吧
 
 TizuMark是一个轻量的Markdown编辑器。
 
