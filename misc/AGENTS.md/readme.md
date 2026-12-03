@@ -1,6 +1,6 @@
 # AGENTS.md
 
-在全局、项目根目录写AGENTS.md文件，约束大模型的行为。
+在全局、项目根目录写AGENTS.md文件，约束大模型的行为，让大模型记住应该遵守的规则。
 
 官网: https://agents.md/  
 github地址: https://github.com/agentsmd/agents.md
