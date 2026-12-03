@@ -16,7 +16,7 @@ url:
 https://opencode.ai/zen/go/v1
 
 模型可以设置
-deepseek-v4-flash
+deepseek-v4.1-flash
 ```
 
 插件
