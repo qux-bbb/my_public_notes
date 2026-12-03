@@ -9,9 +9,7 @@ github地址: https://github.com/DEEIX-AI/Winc/blob/dev/README.zh-CN.md
 - 界面支持中文
 - 好用的Markdown预览
 - 好用的Git diff视图
-
-缺点：
-- 不能配置AI生成Commit信息
+- 可以配置AI生成Commit信息
 
 
 信息来源: https://www.bilibili.com/video/BV1p51izBErq
