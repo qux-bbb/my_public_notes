@@ -7,11 +7,9 @@ github地址: https://github.com/stablyai/orca
 
 Orca, /ˈɔːrkə/, 发音像“奥科”，意思是虎鲸
 
-不支持OpenCode桌面端
-
-适合Github、Jira对接
-
-todo 实际使用一段时间再评价一下
+好用的地方：
+- 安全检查Bot，可以检查出一些问题
+- 工作区板，方便看到哪些需要做，哪些正在做，哪些做完了
 
 
 信息来源: https://www.bilibili.com/video/BV11oag6dEyt
