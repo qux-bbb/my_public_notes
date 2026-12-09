@@ -5,7 +5,10 @@
 官网: https://rust-anything.com/zh  
 github地址: https://github.com/erkamyaman/rust-anything/blob/main/docs/README_ZH.md
 
-本来想试试rust-anything改写xanalyzer，评估结果有4个依赖，现在全重写不太现实，暂时放弃，后面有时间再看看吧
+rust-anything改写xanalyzer
+1. 刚开始评估结果有4个依赖，不好改
+2. 深入沟通觉得可以改
+3. 改完会有bug，需要人工和其他AI再次审核
 
 
 信息来源: https://www.zhihu.com/pin/2108744738933416135
