@@ -1,10 +1,12 @@
 # git---约定式提交
 
-Conventional Commits, 约定式提交，一种用于给提交信息增加人机可读含义的规范。  
+keywords: git 提交规范 commit规范
 
-官网: https://www.conventionalcommits.org/zh-hans/v1.0.0/  
+Conventional Commits, 约定式提交，一种用于给提交信息增加人机可读含义的规范。
 
-一些提交类型：  
+官网: https://www.conventionalcommits.org/zh-hans/v1.0.0/
+
+一些提交类型：
 1. fix: 类型 为 fix 的提交表示在代码库中修复了一个 bug（这和语义化版本中的 PATCH 相对应）；
 2. feat: 类型 为 feat 的提交表示在代码库中新增了一个功能（这和语义化版本中的 MINOR 相对应）；
 3. build: 用于修改项目构建系统，例如修改依赖库、外部接口或者升级 Node 版本等；
@@ -15,6 +17,3 @@ Conventional Commits, 约定式提交，一种用于给提交信息增加人机�
 8. refactor: 用于重构代码，例如修改代码结构、变量名、函数名等但不修改功能逻辑；
 9. perf: 用于优化性能，例如提升代码的性能、减少内存占用等；
 10. test: 用于修改测试用例，例如添加、删除、修改代码的测试用例等。
-
-
-2024/9/8  
