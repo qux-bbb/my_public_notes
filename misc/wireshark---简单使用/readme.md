@@ -98,5 +98,14 @@ win10的系统，打开wireshark之后只有3个USB接口，各种尝试无果
 原链接：http://bobao.360.cn/learning/detail/249.html  
 
 
----
-2017/9/2  
+## 进程信息
+WireShark5.0支持记录流量相关的进程信息
+
+捕获 -> 选项 -> 输出 -> Processes, 可以选择记录进程的信息
+- Don't record processes
+- Record process IDs and names
+- Record process IDs, names, paths, command lines and users
+
+右下角选择配置为“Processes”，每行就会出现PID、Proc Name
+
+左下窗口的 Frame -> Process infomation 可以查看更多进程信息
