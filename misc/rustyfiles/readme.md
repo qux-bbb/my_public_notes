@@ -1,5 +1,7 @@
 # rustyfiles
 
+keywords: Arke
+
 rustyfiles 是一个使用 Rust 编写的文件管理器，支持 Windows、macOS。  
 支持双窗格、可以预览文本、图片、视频，还不错。
 
