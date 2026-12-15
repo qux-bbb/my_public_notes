@@ -8,6 +8,8 @@ github地址: https://github.com/anomalyco/opencode
 skills说明: https://opencode.ai/docs/zh-cn/skills/  
 注意添加或修改skill后，需要重启才会生效
 
+不支持界面添加兼容OpenAI的提供商，但可以 `@opencode` 让OpenCode通过skill方式添加
+
 OpenCode Go
 ```
 url:
