@@ -6,12 +6,14 @@ DeepSeek官方的类似Codex、ZCode的智能体工具
 
 没有ask模式，但是可以把权限改为“仅可查看”
 
+
 ## 密钥存储位置
 ```r
 $DSH_HOME/.credentials.yaml
 # Windows下通常对应
 %USERPROFILE%\.dsh\.credentials.yaml
 ```
+
 
 ## DSH插件
 
@@ -23,12 +25,18 @@ $DSH_HOME/.credentials.yaml
 https://github.com/dsh-market/dsh-market/blob/main/README.zh.md
 
 ### dsh-mnemon
-dsh-mnemon是一个DSH插件，提供记忆功能  
+dsh-mnemon给DSH提供记忆功能  
 https://github.com/omdsh-dev/dsh-mnemon/blob/main/README.zh-CN.md
 
 ### dsh-better-sidebar
 侧边栏完整工作台：内置文件渲染编辑、Git、侧边对话  
 https://github.com/omdsh-dev/DSH-better-sidebar
+
+### dsh-computer-use-win
+提供更好用的电脑、浏览器操控功能  
+https://github.com/Yu-tao-Li/dsh-computer-use-win
+
+信息来源: https://www.zhihu.com/question/2115879674416981763/answer/2115930550485645158
 
 
 ## 想要的功能
