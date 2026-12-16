@@ -1,5 +1,7 @@
 # Open-CoreUI
 
+应该不维护了，完全不推荐。
+
 Open WebUI v0.6.32 的轻量版Rust重写
 
 https://github.com/xxnuo/open-coreui
