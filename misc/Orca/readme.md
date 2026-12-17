@@ -7,6 +7,11 @@ github地址: https://github.com/stablyai/orca
 
 Orca, /ˈɔːrkə/, 发音像“奥科”，意思是虎鲸
 
+如果Orca未识别已安装的OpenCode，命令行修改成下面的形式即可(注意使用真实的用户名)：
+```r
+C:\Users\<username>\AppData\Local\Programs\OpenCode\resources\opencode-cli.exe
+````
+
 优点：
 - 安全检查Bot，可以检查出一些问题
 - 工作区板，方便看到哪些需要做，哪些正在做，哪些做完了
