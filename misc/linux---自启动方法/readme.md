@@ -37,6 +37,7 @@ cron一般用来设置周期性执行任务，把时间指定为 `@reboot` 即�
 
 ## gnome-session-properties
 如果是gnome环境，可以找到这个程序 `gnome-session-properties`, 图形化的界面，指定要执行的命令即可，很方便  
+在较新 GNOME 中没有了 gnome-session-properties，替代方案是打开 设置 → 应用，选择对应程序并开启“自动启动”开关
 
 对应配置文件目录: `~/.config/autostart/`  
 
