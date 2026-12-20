@@ -1,6 +1,7 @@
 # 清风输入法
 
-轻量、快速、可定制的开源中文输入法。
+Rust实现的开源中文输入法，支持Windows、Linux、macOS、Android。
 
 官网: https://windinput.com/  
-github地址: https://github.com/huanfeng/WindInput
+github地址: https://github.com/huanfeng/WindInput  
+Android版github地址: https://github.com/huanfeng/WindInputAndroid
