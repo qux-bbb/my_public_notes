@@ -26,5 +26,6 @@ tailscale set --relay-server-port=40000
 ```conf
 Sources: 11.2.3.4、22.2.3.4
 Destination: 33.2.3.4
+App: tailscale.com/cap/relay
 ```
 这样就可以走中继了，速度会快很多
