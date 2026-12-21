@@ -41,6 +41,7 @@ https://github.com/Yu-tao-Li/dsh-computer-use-win
 
 ## 想要的功能
 1. 打开远端linux机器的目录、本地wsl的目录作为工作区
+2. btw功能
 
 
 ## 参考链接
