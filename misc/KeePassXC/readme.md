@@ -21,5 +21,7 @@ github的About描述是这样的，所以"XC"可能是"cross-platform community-
 KeePassXC is a cross-platform community-driven port of the Windows application “Keepass Password Safe”.  
 
 
----
-2024/1/6  
+## KeePassXC浏览器扩展
+KeePassXC的浏览器扩展可以自动填充对应网站登陆使用的用户名密码，很方便
+
+https://keepassxc.org/download/#browser
