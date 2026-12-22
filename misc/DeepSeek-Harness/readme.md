@@ -29,7 +29,7 @@ dsh-mnemon给DSH提供记忆功能
 https://github.com/omdsh-dev/dsh-mnemon/blob/main/README.zh-CN.md
 
 ### dsh-better-sidebar
-侧边栏完整工作台：内置文件渲染编辑、Git、侧边对话  
+侧边栏完整工作台：内置文件渲染编辑、Git、侧边对话(btw)  
 https://github.com/omdsh-dev/DSH-better-sidebar
 
 ### dsh-computer-use-win
@@ -41,7 +41,6 @@ https://github.com/Yu-tao-Li/dsh-computer-use-win
 
 ## 想要的功能
 1. 打开远端linux机器的目录、本地wsl的目录作为工作区
-2. btw功能
 
 
 ## 参考链接
