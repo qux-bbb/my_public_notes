@@ -4,3 +4,7 @@
 
 官网: https://snowshot.top/zh/index.html  
 github地址: https://github.com/mg-chao/snow-shot
+
+优点：
+- 自动马赛克
+- 曲线箭头
