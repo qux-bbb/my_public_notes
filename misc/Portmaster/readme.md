@@ -15,4 +15,7 @@ Global Settings -> Secure DNS -> Servers -> DNS Servers
 
 默认会阻断连入的网络连接，会影响Localsend、Python的http.server，可以针对应用允许连入或允许全部连入。
 
+如果遇到网络问题，可以先暂停Portmaster观察一下，有可能是它阻止了一些连接。
+
+
 信息来源: https://mp.weixin.qq.com/s/EWt13kBJjBR4QGInO9ZvAA
