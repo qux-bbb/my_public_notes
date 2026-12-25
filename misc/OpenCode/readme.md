@@ -2,7 +2,7 @@
 
 开源 AI 编程智能体
 
-官网: https://opencode.ai/  
+官网: https://opencode.ai/zh  
 github地址: https://github.com/anomalyco/opencode
 
 skills说明: https://opencode.ai/docs/zh-cn/skills/
