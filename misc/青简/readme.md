@@ -7,5 +7,8 @@
 官网: https://qingjian.app/  
 github地址: https://github.com/qingjian-team/qingjian
 
+缺点：
+- 安卓端连RustDesk打“你好”会留下字母
+
 
 信息来源: https://www.zhihu.com/pin/2095463361056191306
