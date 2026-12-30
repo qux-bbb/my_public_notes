@@ -4,6 +4,7 @@ keywords: rustyfiles
 
 Arke是一个用Rust和GPUI写的文件管理器。
 
+官网: https://arke.page/zh-CN  
 github地址: https://github.com/Koimsurai/Arke
 
 名称来源：
